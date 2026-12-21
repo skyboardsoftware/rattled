@@ -1,8 +1,11 @@
-# AnTT
+# AnTT (rattled fork)
 
-Research preview. Not maintained and not accepting contributions.
+Modified fork of Anthropic's AnTT research preview. Original upstream is not maintained and not accepting contributions.
 
-Copyright 2026 Anthropic PBC
+Copyright 2026 Anthropic PBC  
+Modifications Copyright 2026 Skyboard Software (added beginner documentation and repository adjustments)
+
+- [AnTT Quick Start / How-To](docs/howto.md)
 
 AnTT[^1] is a proof assistant implementing predicative [Cartesian cubical type theory](https://www.cambridge.org/core/journals/mathematical-structures-in-computer-science/article/syntax-and-models-of-cartesian-cubical-type-theory/01B9E98DF997F0861E4BA13A34B72A7D). It is most directly inspired by (Cubical) [Agda](https://agda.readthedocs.io/en/latest/getting-started/what-is-agda.html) and [cooltt](https://github.com/RedPRL/cooltt). We use AnTT for the contract and proof layers of [Rattle](../rattle/README.md), our verified Rust-like systems programming language.
 

@@ -26,6 +26,7 @@ antt report FILE                # the check as JSON, with each declaration's ste
 
 | you look for | read |
 |---|---|
+| beginner-friendly walkthrough | `howto.md` |
 | what AnTT lacks: `sorry`, `postulate`, `by`, `with`, `match`, `Prop` | §1 |
 | `omega`: linear arithmetic over the native numbers | §6.3 |
 | case splits on `Bool`, enums, `Option`: `grind_qf` | §6.9 |

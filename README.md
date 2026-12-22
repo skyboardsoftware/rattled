@@ -5,6 +5,19 @@ Research preview. Not maintained and not accepting contributions.
 > [!WARNING]
 > Rattled is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.
 
+## Companion Learning Kit: TitanCodec (`titancodec`)
+
+Want hands-on formal proofs and a zero-allocation Go-to-Rattle curriculum built around a shipping codec? Pair this toolchain repository with the standalone **TCOD TitanCodec Learning Kit**:
+
+* **Learning Kit Repo:** [github.com/skyboardsoftware/titancodec](https://github.com/skyboardsoftware/titancodec)
+* **Production Target:** The real `TCOD`, `TM32`, `TADP` (4-bit IMA-ADPCM), `20x11` half-pel tile, and `TMB1` codec powering **Stemmies™** ([Steam](https://store.steampowered.com/app/1138880/Stemmies/)) and the **Skyboard™ 2.0 Engine** inside **TitanEngine™**.
+* **Verified Proof Suite:** All 12 AnTT codec proof puzzles (`rattle/examples/tcod_puzzles/`) check cleanly, and all 27 solved declarations verify in `0.16 s` and pass the Aeneas-verified `antt-core --kernel proved` slow kernel with `0` axioms.
+* **Start Here:**
+  1. Read the beginner walkthrough in `antt/docs/tcod-howto.md`
+  2. Solve the 12 puzzles in `rattle/examples/tcod_puzzles/` with `antt` built from this repo
+  3. Run the cross-OS Go parity suite (`0 B/op, 0 allocs/op`) in `rattle/examples/tcod_go_parity/`
+  4. Build the 5 verified Rattle codec crates (`tcod_lesson_01_header` through `tcod_lesson_05_mux`) with Bazel
+
 Rattled is a Rust-like, dependently-typed language with the following goals:
 
 - **Correctness**: Rattled enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment.

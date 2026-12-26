@@ -1,7 +1,5 @@
 # Rattled
 
-Research preview. Not maintained and not accepting contributions.
-
 > [!WARNING]
 > Rattled is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.
 
